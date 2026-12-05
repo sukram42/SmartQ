@@ -13,7 +13,7 @@
     "axios": "^1.18.0",
     "chart.js": "^4.4.4",
     "glob-parent": "^6.0.2",
-    "minimatch": "^10.2.1",
+    "minimatch": "^11.0.10",
     "path-parse": "^1.0.7",
     "postcss": "^8.5.23",
     "qrcode.vue": "^3.4.1",
@@ -31,8 +31,8 @@
     "x5-gmaps": "latest"
   },
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.2.0",
-    "@typescript-eslint/parser": "^8.2.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "@vue/cli-plugin-eslint": "~5.0.8",
     "@vue/cli-plugin-pwa": "~5.0.8",
     "@vue/cli-plugin-router": "~5.0.8",
@@ -40,7 +40,7 @@
     "@vue/cli-plugin-vuex": "~5.0.8",
     "@vue/cli-service": "~5.0.8",
     "@vue/eslint-config-standard": "^8.0.1",
-    "@vue/eslint-config-typescript": "^13.0.0",
+    "@vue/eslint-config-typescript": "^14.9.0",
     "eslint": "^9.9.1",
     "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-node": "^11.1.0",
